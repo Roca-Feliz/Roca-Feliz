@@ -1,5 +1,5 @@
 ![Banner](banner.png.jpeg)
-[[!My Skills](https://skillicons.dev/icons?i=c,cpp,matlab,unity)](https://skillicons.dev)
+[[!My Skills](https://skillicons.dev/icons?i=c,cpp,matlab,unity)](https://skillicons.dev)](https://skillicons.dev)
 
 Soy Román García Martínez, estudiante de 1º en el Grado en Informática Industrial y Robótica de la UPV (ETSINF, Vera). 
 Me dedico a crear proyectos informáticos de muchos tipos, desde videojuegos y aplicaciones de productividad hasta web dev.
