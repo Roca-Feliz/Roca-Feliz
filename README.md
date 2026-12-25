@@ -1,6 +1,10 @@
 ![Banner](Visual_Elements/banner.png.jpeg)
-[![My Skills](https://skillicons.dev/icons?i=windows,ubuntu,unity,matlab,c,cpp&theme=dark)](https://skillicons.dev)
-![My Skills](Visual_Elements/RISC-V_dark.png)
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=windows,ubuntu,unity,matlab,c,cpp&theme=dark" height="48" alt="My Skills" />
+  </a>
+  <img src="Visual_Elements/RISC-V_dark.png" height="48" alt="RISC-V" />
+</p>
 Soy Román García Martínez, estudiante de 1º en el Grado en Informática Industrial y Robótica de la UPV (ETSINF, Vera). 
 Actualmente estoy formando un conocimiento completo del hardware y software de ordenadores.
 
