@@ -8,12 +8,12 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="Visual_Elements/WolframMathematica_dark.png">
     <source media="(prefers-color-scheme: light)" srcset="Visual_Elements/WolframMathematica_light.png">
-    <img src="Visual_Elements/WolframMathematica_dark.png" height="48" alt="WolframMathematica" />
+    <img src="Visual_Elements/WolframMathematica_dark.png" height="48" alt="My Skills" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="Visual_Elements/RISC-V_dark.png">
     <source media="(prefers-color-scheme: light)" srcset="Visual_Elements/RISC-V_light.png">
-    <img src="Visual_Elements/RISC-V_dark.png" height="48" alt="RISC-V" />
+    <img src="Visual_Elements/RISC-V_dark.png" height="48" alt="My Skills" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c,cpp&theme=dark">
