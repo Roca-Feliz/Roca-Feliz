@@ -4,7 +4,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=windows,ubuntu,unity,matlab&theme=dark">
     <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=windows,ubuntu,unity,matlab&theme=light">
-    <img src="https://skillicons.dev/icons?i=windows,ubuntu,unity,matlab&theme=dark" height="48" alt="My Skills" />
+    <img src="https://skillicons.dev/icons?i=windows,ubuntu,unity,matlab&theme=dark" alt="My Skills" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="Visual_Elements/WolframMathematica_dark.png">
@@ -19,7 +19,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c,cpp&theme=dark">
     <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=c,cpp&theme=light">
-    <img src="https://skillicons.dev/icons?i=c,cpp&theme=dark" height="48" alt="C y C++" />
+    <img src="https://skillicons.dev/icons?i=c,cpp&theme=dark" alt="C y C++" />
   </picture>
 </p>
 
@@ -31,6 +31,6 @@ Aplicaciones con las que trabajo a diario:
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=visualstudio,vscode,github,notion&theme=dark">
     <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=visualstudio,vscode,github,notion&theme=light">
-    <img src="https://skillicons.dev/icons?i=visualstudio,vscode,github,notion&theme=dark" height="48" alt="Aplicaciones" />
+    <img src="https://skillicons.dev/icons?i=visualstudio,vscode,github,notion&theme=dark" alt="Aplicaciones" />
   </picture>
 </p>
